@@ -1,4 +1,4 @@
-<img src="banner.svg" width="100%" alt="ruben@costa ~ $ whoami → Rúben Costa · Engenharia Informática @ ISEC · backend em Java e Spring Boot" />
+<img src="terminal.svg" width="100%" alt="ruben@costa ~ $ whoami → Rúben Costa · Engenharia Informática @ ISEC · backend em Java e Spring Boot" />
 
 ### `~/projetos`
 
