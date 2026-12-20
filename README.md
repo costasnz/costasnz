@@ -3,6 +3,7 @@
 ### `~/projetos`
 
 - [**moveis-costa**](https://carpintariamoveiscosta.pt) · site da carpintaria da família, no ar e a receber pedidos de clientes · `html` `cloudflare workers`
+- [**cotravel-api**](https://github.com/costasnz/cotravel-api) · API REST para planear viagens em grupo, com login por JWT e notificações em tempo real por WebSocket · `java` `spring boot` `sqlite`
 - [**deep-sea-mining**](https://github.com/costasnz/pa-deep-sea-mining) · jogo com máquina de estados, MVC e testes · `java` `javafx` `junit`
 - [**simulador-jardim**](https://github.com/costasnz/poo-simulador-jardim) · duas hierarquias de classes abstratas com polimorfismo · `c++`
 - [**placar-informativo**](https://github.com/costasnz/TP-SO2) · três programas a falar por named pipes e memória partilhada · `c` `win32`
